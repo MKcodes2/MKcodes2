@@ -11,10 +11,10 @@
 A molecular biologist and software developer, but above all a **curious mind**. I want to research how gene regulation shapes cell identity and behaviour, from development and the brain to tissues and disease.
 
 #
-### 🧬 Molecular Biology
+### 🔬👩‍🔬 Molecular Biology
 
 - 🎓 **BSc Molecular Biology &amp; Genetics** (DUTH), with a year of thesis research at **BRFAA** on gene regulation in breast cancer cells, and two years of training in **DNA cloning**
-- 🧠 Drawn to **molecular neuroscience, developmental and behavioural biology**. More on my lab work in the [portfolio](https://mkcodes2.github.io/#/biology)
+- 🧬 Drawn to how cells take on and change their identity: **gene regulation** in _development_, the _brain_ and _disease_. More on my lab work in the [portfolio](https://mkcodes2.github.io/#/biology)
 
 #
 ### 💻 Software
@@ -59,4 +59,4 @@ A molecular biologist and software developer, but above all a **curious mind**. 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mary-kate-evangelidou/)
 
 #
-🔍👇 **Check out my pinned projects below:**
+🔍👇 **Check out my favourite projects below:**
