@@ -8,7 +8,7 @@
 
 
 ## 👋 Hi, I'm Mary Kate, or just MK!
-A molecular biologist and software developer, but above all a **curious mind**. I want to research how gene regulation shapes cell identity and behaviour, from development and the brain to tissues and disease.
+A molecular biologist and software developer, but above all a **curious mind**. I want to research how living systems work, from genes and cells to the brain and behaviour, at the bench and with code.
 
 #
 ### 🔬👩‍🔬 Molecular Biology
